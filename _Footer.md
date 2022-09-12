@@ -1,6 +1,5 @@
-<div align="center">
-
-[<= Go to Previous Pages](https://github.com/MGalaCyber/Discord.js-v14-Handler-Template/wiki) |--------------------------------------| 
-[Go to Next Pages =>](https://github.com/MGalaCyber/Discord.js-v14-Handler-Template/wiki/Making-New-Application-Bot)
-
-</div>
+<p align="center">
+  <a href="https://discord.gg/VzGNhtmmfB" target="_blank">
+      <img src="https://discordapp.com/api/guilds/826406117658853417/widget.png?style=banner2" alt="Discord server">
+  </a>
+</p>
