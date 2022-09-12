@@ -1,5 +1,3 @@
-# Step [ 1 ]
-
 ---------
 ### I suggest downloading the template handler in the [Releases](https://github.com/MGalaCyber/Discord.js-v14-Handler-Template/releases/latest) column, to avoid bugs
 
