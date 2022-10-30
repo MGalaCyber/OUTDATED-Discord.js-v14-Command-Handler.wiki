@@ -31,7 +31,7 @@
    <img src="https://media.discordapp.net/attachments/886927451387727874/1018819251513077800/unknown.png" width="50%"></img>
 </a>
 
-- Now go to `OAuth2 > URL Generator` and choise option like image bellow. For Permission you can custom with [Calculator Permission](https://discordapi.com/permissions.html). Then copy the invite url and paste to browser and invite bot to your discord server.
+- Now go to `OAuth2 > URL Generator` and choise option like image below. For Permission you can custom with [Calculator Permission](https://discordapi.com/permissions.html). Then copy the invite url and paste to browser and invite bot to your discord server.
 <a href="https://github.com/MGalaCyber/Discord.js-v14-Handler-Template">
    <img src="https://media.discordapp.net/attachments/886927451387727874/1018820522689179658/unknown.png" width="50%"></img>
    <img src="https://media.discordapp.net/attachments/886927451387727874/1018820934813089822/unknown.png" width="50%"></img>
